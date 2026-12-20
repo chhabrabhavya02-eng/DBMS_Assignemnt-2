@@ -2,7 +2,7 @@
 
 ![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Complete-blue?style=flat)
-![Marks](https://img.shields.io/badge/Weight-15%20Marks-orange?style=flat)
+
 
 An individual data-analysis project investigating **two distinct business problems** using MongoDB queries and multi-stage aggregation pipelines on the **Telco Customer Churn** dataset.
 
